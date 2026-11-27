@@ -1,16 +1,9 @@
-# Tech stack
+![Python](https://img.shields.io/badge/Python-242936?style=flat-square&logo=python&logoColor=6DAAE5) ![TypeScript](https://img.shields.io/badge/TypeScript-242936?style=flat-square&logo=typescript&logoColor=63A5EE) ![JavaScript](https://img.shields.io/badge/JavaScript-242936?style=flat-square&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/C%2B%2B-242936?style=flat-square&logo=cplusplus&logoColor=7AB7FF) ![Java](https://img.shields.io/badge/Java-242936?style=flat-square&logo=openjdk&logoColor=F59B77) ![PHP](https://img.shields.io/badge/PHP-242936?style=flat-square&logo=php&logoColor=ADB5F2) ![Bash](https://img.shields.io/badge/Bash-242936?style=flat-square&logo=gnubash&logoColor=A9DB9C) ![SQL](https://img.shields.io/badge/SQL-242936?style=flat-square) ![Solidity](https://img.shields.io/badge/Solidity-242936?style=flat-square&logo=solidity&logoColor=C9CDD8)
 
-**Languages**  
-Python · TypeScript · JavaScript · SQL · C++ · Java · PHP · Bash · Solidity
+![FastAPI](https://img.shields.io/badge/FastAPI-242936?style=flat-square&logo=fastapi&logoColor=3BC6B3) ![Django](https://img.shields.io/badge/Django-242936?style=flat-square&logo=django&logoColor=6FD0AA) ![Flask](https://img.shields.io/badge/Flask-242936?style=flat-square&logo=flask&logoColor=E3E8F4) ![Node.js](https://img.shields.io/badge/Node.js-242936?style=flat-square&logo=nodedotjs&logoColor=87C977) ![Express](https://img.shields.io/badge/Express-242936?style=flat-square&logo=express&logoColor=B7C1D5) ![React](https://img.shields.io/badge/React-242936?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-242936?style=flat-square&logo=nextdotjs&logoColor=E3E8F4)
 
-**Web & backend**  
-FastAPI · Django · Flask · Node.js · Express · React · Next.js
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-242936?style=flat-square&logo=postgresql&logoColor=80B8EA) ![MySQL](https://img.shields.io/badge/MySQL-242936?style=flat-square&logo=mysql&logoColor=6CA7CA) ![SQLite](https://img.shields.io/badge/SQLite-242936?style=flat-square&logo=sqlite&logoColor=89CAE9) ![MongoDB](https://img.shields.io/badge/MongoDB-242936?style=flat-square&logo=mongodb&logoColor=61D27F) ![Redis](https://img.shields.io/badge/Redis-242936?style=flat-square&logo=redis&logoColor=FF7474) ![Celery](https://img.shields.io/badge/Celery-242936?style=flat-square&logo=celery&logoColor=A9CF54)
 
-**Data & messaging**  
-PostgreSQL · MySQL · SQLite · MongoDB · Redis · Celery
+![scikit-learn](https://img.shields.io/badge/scikit--learn-242936?style=flat-square&logo=scikitlearn&logoColor=FFB873) ![TensorFlow](https://img.shields.io/badge/TensorFlow-242936?style=flat-square&logo=tensorflow&logoColor=FF9C49) ![Keras](https://img.shields.io/badge/Keras-242936?style=flat-square&logo=keras&logoColor=FF7777) ![spaCy](https://img.shields.io/badge/spaCy-242936?style=flat-square&logo=spacy&logoColor=69B5F2) ![NLTK](https://img.shields.io/badge/NLTK-242936?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-242936?style=flat-square)
 
-**AI & machine learning**  
-scikit-learn · TensorFlow · Keras · spaCy · NLTK · ChromaDB
-
-**Developer tools**  
-Git · Docker · Kubernetes
+![Git](https://img.shields.io/badge/Git-242936?style=flat-square&logo=git&logoColor=FF876D) ![Docker](https://img.shields.io/badge/Docker-242936?style=flat-square&logo=docker&logoColor=68AEFF) ![Kubernetes](https://img.shields.io/badge/Kubernetes-242936?style=flat-square&logo=kubernetes&logoColor=7BA7FD)
